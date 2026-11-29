@@ -1,4 +1,4 @@
-# 🌍 EMWare.AI - AI-Powered Travel Planner
+# 🌍 Travel Planner (AI-Powered)
 
 **Your Personal AI Travel Concierge**
 
@@ -8,7 +8,7 @@
 
 ## 📖 About
 
-EMWare.AI is an intelligent travel planning platform that uses AI to create personalized travel itineraries in seconds. Tell us where you want to go, your budget, and preferences - our AI crafts a complete trip plan with hotel recommendations, daily activities, and stunning visuals.
+Travel Planner is an intelligent travel planning platform that uses AI to create personalized travel itineraries in seconds. Tell us where you want to go, your budget, and preferences - our AI crafts a complete trip plan with hotel recommendations, daily activities, and stunning visuals.
 
 ## ✨ Features
 
@@ -34,8 +34,8 @@ EMWare.AI is an intelligent travel planning platform that uses AI to create pers
 
 1. **Clone and install**
    ```bash
-   git clone https://github.com/your-username/EMWare.AI.git
-   cd EMWare.AI
+   git clone https://github.com/aayushmishra321/Travel-Planner.git
+   cd Travel-Planner
    npm install
    ```
 
@@ -53,8 +53,7 @@ EMWare.AI is an intelligent travel planning platform that uses AI to create pers
    npm run dev
    ```
 
-## � Usagen
-
+## 📝 Usage
 1. Sign in with Auth0
 2. Enter destination, dates, budget, and travel companions
 3. Generate your personalized itinerary
